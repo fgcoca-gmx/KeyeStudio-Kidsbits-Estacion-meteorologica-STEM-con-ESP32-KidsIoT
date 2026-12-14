@@ -1,0 +1,98 @@
+#mi-dialogo{
+  background-color: rgba(227, 242, 253, 0.8);
+  color: #082ae9;
+  width: auto
+  padding: 2rem;
+  border: solid 3px #8B008B;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(44, 119, 1, 0.3);
+  position: relative;
+.cerrar-aspa {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+}
+}
+
+#mi-dialogo::backdrop {
+  background: rgba(204, 182, 182, 0.5);
+}
+
+#mi-dialogo button {
+  color: #8B008B;
+  padding: 0.6rem 1.2rem;
+  border: solid;
+  border-radius: 6px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+
+}
+.center-text {
+  text-align: center;
+}
+
+.enlace-centrado {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.center-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%; /* Opcional: ajusta el tamaño si lo deseas */
+}
+
+.center-img15 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 15%; /* Opcional: ajusta el tamaño si lo deseas */
+}
+
+.center-img20 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 20%; /* Opcional: ajusta el tamaño si lo deseas */
+}
+
+.center-img30 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30%; /* Opcional: ajusta el tamaño si lo deseas */
+}
+
+.center-img40 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 40%; /* Opcional: ajusta el tamaño si lo deseas */
+}
+
+.center-img50 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%; /* Opcional: ajusta el tamaño si lo deseas */
+}
+
+.center-img75 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 75%; /* Opcional: ajusta el tamaño si lo deseas */
+}
+
+<figure markdown="span">
+  ![WiFi ESP32](../img/MB/globo_wifi.png){.center-img100}
+  <figcaption>Imagen creada con ChatGPT</figcaption>
+</figure>
