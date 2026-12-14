@@ -1,0 +1,200 @@
+# 1. Información de la web
+site_name: KeyeStudio Kidsbits, Estacion meteorologica STEM con ESP32, KidsIoT
+site_description: El kit con formato Lego está diseñado para niños de entre 9 y 12 años. En esta web nos centraremos en la versión KidsIoT con ESP32 y su programación con MicroBlocks (https://microblocks.fun).
+site_author: Federico Coca
+site_url: https://github.com/fgcoca-gmx/KeyeStudio-Kidsbits-Estacion-meteorologica-STEM-con-ESP32-KidsIoT/blob/main
+
+# 2. Repositorio
+repo_name: KeyeStudio-Kidsbits-Estacion-meteorologica-STEM-con-ESP32-KidsIoT
+repo_url: https://github.com/fgcoca-gmx/KeyeStudio-Kidsbits-Estacion-meteorologica-STEM-con-ESP32-KidsIoT
+edit_uri: ""
+
+# 3. Footer
+copyright:
+  Copyright &copy; Copyright y copia; 2025 Federico Coca 
+  <a href="#consent">Cambiar configuración de cookies</a>
+
+extra:
+  # Footer - No poner que está hecho con MkDocs
+  generator: true
+  # Footer - Iconos
+  social:
+    - icon: fontawesome/brands/bluesky
+      link: https://bsky.app/profile/fgcoca.bsky.social
+      name: Bluesky de Federico Coca
+    - icon: fontawesome/brands/github
+      link: https://github.com/fgcoca
+      name: Github de Federico Coca
+    - icon: fontawesome/brands/square-instagram
+      link: https://www.instagram.com/cocafederico/?hl=es
+      name: Instagram de Federico Coca
+
+# Cookies
+extra:
+  consent:
+    title: Consentimiento de cookies
+    description: 
+      Se utilizan cookies para reconocer las visitas repetidas
+      y sus preferencias, así como para medir la eficacia de 
+      nuestra documentación y si los usuarios encuentran lo que buscan.
+      Al aceptar, nos ayudas a mejorar nuestra documentación.
+    actions:
+      - accept
+      - reject
+      - manage
+
+# 4. Navegación
+nav:
+  - Introducción: index.md
+  - kidsIoT: 
+    - Placa: kidsiot.md
+    - Pines: kidsiot_pines.md
+  - Experimentos, montaje y conexión: 
+    - 1. Detector de lluvia: kidsiot_experimentos_1.md
+    - 2. Alarma de incendios: kidsiot_experimentos_2.md
+    - 3. Detector de campo magnético: kidsiot_experimentos_3.md
+    - 4. Detector de truenos: kidsiot_experimentos_4.md
+    - 5. Detector de temperatura: kidsiot_experimentos_5.md
+    - 6.- Detector de luz ultravioleta: kidsiot_experimentos_6.md
+    - 7.- Detector de presión atmosférica: kidsiot_experimentos_7.md
+  - MicroBlocks:
+    - Guia de inicio: guia_uBlocks.md
+    - La plataforma: plataforma.md
+    - Los cuatro pilares de MicroBlocks: pilares_uBlocks.md
+    - Entorno de programación: entorno_uBlocks.md
+    - Boardie, un tablero virtual para MicroBlocks: Boardie.md
+    - Web Serial ESPTool: webserial_esptool.md
+    - Descarga de programas: actividades.md
+    - Actividades:
+      - 1. Parpadeo de un LED: experimentos.md
+
+#- Ayuda:
+    #- Chuleta: ayuda/ayuda.md
+    #- Chuleta de Markdown: ayuda/markdown.md
+    #- Chuleta de Material Design: ayuda/material.md
+
+  - Miscelanea:
+    - Autor: Miscelanea/about.md 
+    - Licencias: Miscelanea/lic.md
+    - Software utilizado: Miscelanea/soft.md
+
+# 5. Google Analytics
+#google_analytics:
+#  - !!python/object/apply:os.getenv ["GOOGLE_ANALYTICS_KEY"]
+#  - auto
+
+extra_css:
+  - stylesheets/extra.css
+
+# 6. Configuración del tema
+theme:
+  name: material
+  # Color - Fuentes - Lenguaje
+  palette:
+    # Light Mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/lightbulb
+        name: Modo Oscuro
+      primary: light blue
+      accent: deep purple 
+    # Dark Mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/lightbulb-outline
+        name: Modo Claro
+      primary: light blue
+      accent: deep purple
+  # Fuente
+  font:
+    text: Roboto 
+    code: Roboto Mono 
+  # Lenguage
+  language: es
+  logo: img/favicon.png 
+  favicon: img/favicon.png 
+  # Icono del repo
+  icon:
+    repo: fontawesome/brands/github
+  # Pestañas de navegación y botón copiar
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky #pestañas fijas sin desaparecer al hacer scroll
+    - content.code.copy # Botón copiar en bloques de código    
+# Caracteristicas especiales
+features:
+    - navigation.instant
+    - navigation.tracking
+    #- navigation.tabs
+    #- navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    # Experimental
+    - search.suggest
+    - search.highlight
+    - search.share
+
+# 7. Extensiones
+markdown_extensions:
+  # Python Markdown
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  # Python Markdown Extensions
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: false
+      linenums: false
+      linenums_style: pymdownx-inline
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+# 8. Necesario para la extensión pydownx.arithmatex
+extra_javascript:
+  - plugins/mathjax.js
+
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+# 9. Plugins
+plugins:
+  - search:
+      lang: es
+      separator: '[\s\-,:!=\[\]()"/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: slide
+      width: "100%"
+      height: auto
+      zoomable: true
+      draggable: true
+      auto_caption: false
+      caption_position: bottom
